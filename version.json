@@ -1,9 +1,9 @@
 {
-  "version": "1.6.2",
-  "versionCode": 222,
-  "url": "https://cs2-schedule.app.workbuddy.host/cs2-schedule-1.6.2.apk?sharecode=3YDGVUFB2U",
-  "sha256": "DC2C6B488A767A5A6F962EDC52F5B06A85D064DB6B5B0C2C8244357B30D68533",
-  "size": 2280082,
-  "notes": "正在打的比赛现在能看到逐图实时比分了：赛程卡片大字显示系列赛大比分、下面小字显示当前对局比分，详情页逐图也同步显示。图一图二打完后，点开图块即可看到双方选手的当场数据。选手头像显示不全的问题也修好了。\n\n—— 姚帅",
-  "publishedAt": "2026-12-11"
+  "version": "1.6.3",
+  "versionCode": 223,
+  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.3.apk",
+  "sha256": "580075BCA41CCAE833771493E82FAD9A6DD46720E756D74188768A2D18DF0C98",
+  "size": 2280085,
+  "notes": "新增 GitHub Pages 下载镜像：workbuddy 站点维护或部署通道故障时，更新检查会自动从 Pages 镜像拿最新版本，下载更快也更稳。\n\n—— 姚帅",
+  "publishedAt": "2026-12-12"
 }
