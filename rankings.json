@@ -2,301 +2,301 @@
  {
   "rank": 1,
   "name": "MOUZ",
-  "points": 1960,
+  "points": 1959,
   "region": "欧洲"
  },
  {
   "rank": 2,
-  "name": "Vitality",
-  "points": 1922,
-  "region": "欧洲"
- },
- {
-  "rank": 3,
   "name": "FURIA",
-  "points": 1912,
+  "points": 1938,
   "region": "美洲"
  },
  {
+  "rank": 3,
+  "name": "Vitality",
+  "points": 1863,
+  "region": "欧洲"
+ },
+ {
   "rank": 4,
-  "name": "Aurora",
-  "points": 1860,
+  "name": "BETBOOM",
+  "points": 1846,
   "region": "欧洲"
  },
  {
   "rank": 5,
   "name": "Spirit",
-  "points": 1842,
+  "points": 1845,
   "region": "欧洲"
  },
  {
   "rank": 6,
-  "name": "BETBOOM",
-  "points": 1786,
+  "name": "Aurora",
+  "points": 1790,
   "region": "欧洲"
  },
  {
   "rank": 7,
-  "name": "Falcons",
-  "points": 1764,
+  "name": "Natus Vincere",
+  "points": 1762,
   "region": "欧洲"
  },
  {
   "rank": 8,
-  "name": "FUT",
-  "points": 1721,
+  "name": "Falcons",
+  "points": 1740,
   "region": "欧洲"
  },
  {
   "rank": 9,
-  "name": "Legacy",
-  "points": 1662,
-  "region": "美洲"
+  "name": "The MongolZ",
+  "points": 1716,
+  "region": "亚洲"
  },
  {
   "rank": 10,
-  "name": "Nemiga",
-  "points": 1650,
+  "name": "FUT",
+  "points": 1678,
   "region": "欧洲"
  },
  {
   "rank": 11,
   "name": "G2",
-  "points": 1616,
+  "points": 1643,
   "region": "欧洲"
  },
  {
   "rank": 12,
-  "name": "1win",
-  "points": 1598,
+  "name": "Nemiga",
+  "points": 1626,
   "region": "欧洲"
  },
  {
   "rank": 13,
-  "name": "Natus Vincere",
-  "points": 1589,
+  "name": "1win",
+  "points": 1600,
   "region": "欧洲"
  },
  {
   "rank": 14,
-  "name": "Astralis",
-  "points": 1572,
+  "name": "NIP",
+  "points": 1574,
   "region": "欧洲"
  },
  {
   "rank": 15,
-  "name": "NIP",
-  "points": 1564,
-  "region": ""
- },
- {
-  "rank": 16,
   "name": "PVISION",
-  "points": 1560,
-  "region": ""
- },
- {
-  "rank": 17,
-  "name": "The MongolZ",
-  "points": 1554,
+  "points": 1567,
   "region": "亚洲"
  },
  {
+  "rank": 16,
+  "name": "Legacy",
+  "points": 1557,
+  "region": "美洲"
+ },
+ {
+  "rank": 17,
+  "name": "Astralis",
+  "points": 1554,
+  "region": "欧洲"
+ },
+ {
   "rank": 18,
-  "name": "Heroic",
-  "points": 1548,
+  "name": "100 Thieves",
+  "points": 1541,
   "region": "欧洲"
  },
  {
   "rank": 19,
-  "name": "MIBR",
-  "points": 1546,
-  "region": "美洲"
- },
- {
-  "rank": 20,
-  "name": "FaZe",
-  "points": 1539,
-  "region": "欧洲"
- },
- {
-  "rank": 21,
   "name": "Liquid",
   "points": 1528,
   "region": "美洲"
  },
  {
+  "rank": 20,
+  "name": "BIG",
+  "points": 1503,
+  "region": "欧洲"
+ },
+ {
+  "rank": 21,
+  "name": "MIBR",
+  "points": 1488,
+  "region": "美洲"
+ },
+ {
   "rank": 22,
-  "name": "Eternal Fire",
-  "points": 1513,
+  "name": "Fnatic",
+  "points": 1478,
   "region": "欧洲"
  },
  {
   "rank": 23,
-  "name": "100 Thieves",
-  "points": 1511,
+  "name": "B8",
+  "points": 1453,
   "region": "欧洲"
  },
  {
   "rank": 24,
-  "name": "9z",
-  "points": 1490,
-  "region": "美洲"
+  "name": "Heroic",
+  "points": 1453,
+  "region": "欧洲"
  },
  {
   "rank": 25,
-  "name": "M80",
-  "points": 1489,
-  "region": "美洲"
+  "name": "FlyQuest",
+  "points": 1452,
+  "region": "亚洲"
  },
  {
   "rank": 26,
-  "name": "HOTU",
-  "points": 1488,
+  "name": "Eternal Fire",
+  "points": 1450,
   "region": "欧洲"
  },
  {
   "rank": 27,
-  "name": "Fnatic",
-  "points": 1488,
+  "name": "HOTU",
+  "points": 1438,
   "region": "欧洲"
  },
  {
   "rank": 28,
-  "name": "B8",
-  "points": 1472,
-  "region": "欧洲"
+  "name": "M80",
+  "points": 1404,
+  "region": "美洲"
  },
  {
   "rank": 29,
-  "name": "DENDELE",
-  "points": 1466,
-  "region": "美洲"
+  "name": "SINNERS",
+  "points": 1401,
+  "region": "欧洲"
  },
  {
   "rank": 30,
-  "name": "Inner Circle",
-  "points": 1423,
-  "region": "欧洲"
- },
- {
-  "rank": 31,
-  "name": "Virtus.pro",
-  "points": 1421,
-  "region": "欧洲"
- },
- {
-  "rank": 32,
-  "name": "BIG",
-  "points": 1408,
-  "region": "欧洲"
- },
- {
-  "rank": 33,
-  "name": "SINNERS",
-  "points": 1408,
-  "region": "欧洲"
- },
- {
-  "rank": 34,
-  "name": "K27",
-  "points": 1407,
-  "region": "欧洲"
- },
- {
-  "rank": 35,
-  "name": "Imperial",
-  "points": 1406,
-  "region": "美洲"
- },
- {
-  "rank": 36,
-  "name": "JiJieHao",
+  "name": "Luminosity",
   "points": 1400,
   "region": "欧洲"
  },
  {
-  "rank": 37,
-  "name": "GamerLegion",
-  "points": 1392,
+  "rank": 31,
+  "name": "FaZe",
+  "points": 1393,
   "region": "欧洲"
  },
  {
-  "rank": 38,
-  "name": "Wildcard",
-  "points": 1391,
+  "rank": 32,
+  "name": "Magic",
+  "points": 1383,
+  "region": "欧洲"
+ },
+ {
+  "rank": 33,
+  "name": "Virtus.pro",
+  "points": 1377,
+  "region": "欧洲"
+ },
+ {
+  "rank": 34,
+  "name": "DENDELE",
+  "points": 1363,
   "region": "美洲"
  },
  {
+  "rank": 35,
+  "name": "Sangal",
+  "points": 1357,
+  "region": "欧洲"
+ },
+ {
+  "rank": 36,
+  "name": "Imperial",
+  "points": 1357,
+  "region": "美洲"
+ },
+ {
+  "rank": 37,
+  "name": "Envy",
+  "points": 1338,
+  "region": "美洲"
+ },
+ {
+  "rank": 38,
+  "name": "JiJieHao",
+  "points": 1337,
+  "region": "欧洲"
+ },
+ {
   "rank": 39,
-  "name": "Nemesis",
-  "points": 1371,
+  "name": "K27",
+  "points": 1328,
   "region": "欧洲"
  },
  {
   "rank": 40,
-  "name": "Luminosity",
-  "points": 1371,
+  "name": "GamerLegion",
+  "points": 1325,
   "region": "欧洲"
  },
  {
   "rank": 41,
-  "name": "Magic",
-  "points": 1365,
-  "region": "欧洲"
+  "name": "Wildcard",
+  "points": 1314,
+  "region": "美洲"
  },
  {
   "rank": 42,
   "name": "BBL",
-  "points": 1365,
+  "points": 1310,
   "region": "欧洲"
  },
  {
   "rank": 43,
-  "name": "Envy",
-  "points": 1359,
-  "region": ""
+  "name": "9z",
+  "points": 1308,
+  "region": "美洲"
  },
  {
   "rank": 44,
-  "name": "Sangal",
-  "points": 1359,
-  "region": "欧洲"
+  "name": "Lynn Vision",
+  "points": 1308,
+  "region": "亚洲"
  },
  {
   "rank": 45,
-  "name": "BC.G",
-  "points": 1337,
-  "region": ""
+  "name": "Inner Circle",
+  "points": 1279,
+  "region": "欧洲"
  },
  {
   "rank": 46,
-  "name": "PRIVATE",
-  "points": 1335,
+  "name": "Nemesis",
+  "points": 1263,
   "region": "欧洲"
  },
  {
   "rank": 47,
-  "name": "NRG",
-  "points": 1322,
-  "region": "美洲"
+  "name": "Betclic",
+  "points": 1255,
+  "region": "欧洲"
  },
  {
   "rank": 48,
-  "name": "FlyQuest",
-  "points": 1318,
-  "region": "亚洲"
- },
- {
-  "rank": 49,
   "name": "BESTIA",
-  "points": 1312,
+  "points": 1250,
   "region": "美洲"
  },
  {
+  "rank": 49,
+  "name": "Alliance",
+  "points": 1248,
+  "region": "欧洲"
+ },
+ {
   "rank": 50,
-  "name": "Betclic",
-  "points": 1306,
+  "name": "SAW",
+  "points": 1242,
   "region": "欧洲"
  }
 ]

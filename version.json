@@ -1,9 +1,9 @@
 {
-  "version": "1.6.3",
-  "versionCode": 223,
-  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.3.apk",
-  "sha256": "580075BCA41CCAE833771493E82FAD9A6DD46720E756D74188768A2D18DF0C98",
-  "size": 2280085,
-  "notes": "新增 GitHub Pages 下载镜像：workbuddy 站点维护或部署通道故障时，更新检查会自动从 Pages 镜像拿最新版本，下载更快也更稳。\n\n—— 姚帅",
+  "version": "1.6.4",
+  "versionCode": 224,
+  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.4.apk",
+  "sha256": "86EC1DD7644E1C2BA5944818190FB68E95F49B9915017A29B8EDA38E5330F3AD",
+  "size": 2284336,
+  "notes": "VRS 战队排名更新到 Valve 官方 2026-12-07 期，修复榜单内容与期号不一致的问题。\n\n—— 姚帅",
   "publishedAt": "2026-12-12"
 }
