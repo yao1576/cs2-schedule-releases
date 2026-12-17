@@ -1,9 +1,9 @@
 {
-  "version": "1.6.5",
-  "versionCode": 225,
-  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.5.apk",
-  "sha256": "68CE3B086CFD7BEC4DCD8C49BA4AC7162A00D2A57E400FE1541A63DEADC21B6F",
-  "size": 2280083,
-  "notes": "修复同两队多次交手时的比分错乱：1W 对黑豹的小组赛已结束，不该把 2:0 套到还没开打的半决赛上。现在两场各自独立显示。\n\n—— 姚帅",
-  "publishedAt": "2026-12-12"
+  "version": "1.6.7",
+  "versionCode": 227,
+  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.7.apk",
+  "sha256": "2741E7608A4D710A53B74159C710489F69775AFAD4606A868A4C8B45D7939894",
+  "size": 2234957,
+  "notes": "修复新加坡 Major 淘汰赛阶段显示错误：赛事结束后 5E 实时源会被跳过，淘汰赛的 8 场比赛被错误归到「第三阶段」。现在会按赛程时间识别淘汰赛，正确显示 1/4决赛、半决赛、季军赛和决赛。另外修了几处资源占用的小问题：看过的头像图片不再占着文件句柄不放，头像下载失败时也会及时断开连接；顺手清掉了超过 90 天的旧赛事数据。\n\n—— 姚帅",
+  "publishedAt": "2026-12-17"
 }
