@@ -1,9 +1,9 @@
 {
-  "version": "1.7.2",
-  "versionCode": 232,
-  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.7.2.apk",
-  "sha256": "722CFF5425F9FB4D3251F7F600053F995E31A5A7ECC223371DD769E6EB30E096",
-  "size": 2239055,
-  "notes": "5E 改名现在下一次刷新就生效（不再等 30 分钟）；赛事日期保留原样、不再被 5E 的不准日期覆盖；5E 一旦公布举办地会自动补上。同时清理了一批无用代码。\n\n—— 姚帅",
+  "version": "1.7.4",
+  "versionCode": 234,
+  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.7.4.apk",
+  "sha256": "981D2395F03058C3FC8D3803AC460B793D3737CE959ECEADEC486FB15B3657BF",
+  "size": 2243148,
+  "notes": "修了深色模式下底部「战队」选中的滑块贴到右边缘、和边缘重叠的问题。\n\n—— 姚帅",
   "publishedAt": "2026-12-29"
 }
