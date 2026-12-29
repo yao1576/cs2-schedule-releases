@@ -38,12 +38,6 @@
    "players": 0
   },
   {
-   "key": "5e-8771",
-   "name": "CS 亚洲邀请赛 2027",
-   "eventId": 8771,
-   "players": 0
-  },
-  {
    "key": "5e-8297",
    "name": "FiRe Major 布宜诺斯艾利斯 2027",
    "eventId": 8297,
@@ -59,12 +53,6 @@
    "key": "5e-8295",
    "name": "BLAST 赏金赛 2027 S1",
    "eventId": 8295,
-   "players": 0
-  },
-  {
-   "key": "5e-8327",
-   "name": "BLAST 赏金赛 2027 S2",
-   "eventId": 8327,
    "players": 0
   },
   {
@@ -90,6 +78,30 @@
    "name": "ESL Pro League S24",
    "eventId": 8244,
    "players": 6
+  },
+  {
+   "key": "5e-8325",
+   "name": "BLAST 新加坡公开赛 2027",
+   "eventId": 8325,
+   "players": 0
+  },
+  {
+   "key": "5e-8320",
+   "name": "IEM 美国 2027",
+   "eventId": 8320,
+   "players": 0
+  },
+  {
+   "key": "5e-8540",
+   "name": "PGL 乌兰巴托 2027",
+   "eventId": 8540,
+   "players": 0
+  },
+  {
+   "key": "5e-8321",
+   "name": "ESL 巴西 2027",
+   "eventId": 8321,
+   "players": 0
   }
  ],
  "players": [

@@ -1,9 +1,9 @@
 {
-  "version": "1.6.7",
-  "versionCode": 227,
-  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.6.7.apk",
-  "sha256": "2741E7608A4D710A53B74159C710489F69775AFAD4606A868A4C8B45D7939894",
-  "size": 2234957,
-  "notes": "修复新加坡 Major 淘汰赛阶段显示错误：赛事结束后 5E 实时源会被跳过，淘汰赛的 8 场比赛被错误归到「第三阶段」。现在会按赛程时间识别淘汰赛，正确显示 1/4决赛、半决赛、季军赛和决赛。另外修了几处资源占用的小问题：看过的头像图片不再占着文件句柄不放，头像下载失败时也会及时断开连接；顺手清掉了超过 90 天的旧赛事数据。\n\n—— 姚帅",
-  "publishedAt": "2026-12-17"
+  "version": "1.7.2",
+  "versionCode": 232,
+  "url": "https://yao1576.github.io/cs2-schedule-releases/cs2-schedule-1.7.2.apk",
+  "sha256": "722CFF5425F9FB4D3251F7F600053F995E31A5A7ECC223371DD769E6EB30E096",
+  "size": 2239055,
+  "notes": "5E 改名现在下一次刷新就生效（不再等 30 分钟）；赛事日期保留原样、不再被 5E 的不准日期覆盖；5E 一旦公布举办地会自动补上。同时清理了一批无用代码。\n\n—— 姚帅",
+  "publishedAt": "2026-12-29"
 }
